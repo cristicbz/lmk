@@ -1,0 +1,27 @@
+[package]
+name = "lmk-model"
+description = "Qwen3(-ASR) text decoder on device: LMKM container, byte-level BPE tokenizer, int4 forward with a beam KV cache, LanguageModel trait"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+testing = []
+
+[dependencies]
+lmk-num = { workspace = true }
+lmk-kernels = { workspace = true }
+half = { workspace = true }
+unicode-normalization = { workspace = true }
+rayon = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true, features = ["float_roundtrip"] }
+
+[dev-dependencies]
+lmk-model = { path = ".", features = ["testing"] }
+flate2 = { workspace = true }
+
+[lints]
+workspace = true

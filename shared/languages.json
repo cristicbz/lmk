@@ -1,0 +1,223 @@
+{
+  "notes": [
+    "Languages the user can select (long-press the space bar). Order = display order.",
+    "name: English name, used in the LM prompt header '<name> text:\\n'.",
+    "native: label shown in the picker. short: space-bar label.",
+    "lexicon: whether shared/lexicon/<code>.tsv.gz exists (word-frequency list).",
+    "All lexicon languages are fully typable with the qwerty-eu layout + long-press accents.",
+    "prompt: the header written in the language itself (header_style=2).",
+    "letters: the non-ASCII letters the language uses; long-press popups only offer letters of the selected languages."
+  ],
+  "default": [
+    "en"
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "native": "English",
+      "short": "EN",
+      "lexicon": true,
+      "prompt": "English text:",
+      "letters": ""
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "native": "Français",
+      "short": "FR",
+      "lexicon": true,
+      "prompt": "Texte en français :",
+      "letters": "àâæçéèêëîïôœùûüÿ"
+    },
+    {
+      "code": "de",
+      "name": "German",
+      "native": "Deutsch",
+      "short": "DE",
+      "lexicon": true,
+      "prompt": "Deutscher Text:",
+      "letters": "äöüß"
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "native": "Español",
+      "short": "ES",
+      "lexicon": true,
+      "prompt": "Texto en español:",
+      "letters": "áéíñóúü"
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "native": "Italiano",
+      "short": "IT",
+      "lexicon": true,
+      "prompt": "Testo in italiano:",
+      "letters": "àèéìíîòóùú"
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "native": "Português",
+      "short": "PT",
+      "lexicon": true,
+      "prompt": "Texto em português:",
+      "letters": "áâãàçéêíóôõú"
+    },
+    {
+      "code": "ro",
+      "name": "Romanian",
+      "native": "Română",
+      "short": "RO",
+      "lexicon": true,
+      "prompt": "Text în limba română:",
+      "letters": "ăâîșț"
+    },
+    {
+      "code": "pl",
+      "name": "Polish",
+      "native": "Polski",
+      "short": "PL",
+      "lexicon": true,
+      "prompt": "Tekst w języku polskim:",
+      "letters": "ąćęłńóśźż"
+    },
+    {
+      "code": "nl",
+      "name": "Dutch",
+      "native": "Nederlands",
+      "short": "NL",
+      "lexicon": true,
+      "prompt": "Nederlandse tekst:",
+      "letters": "éèëïóöü"
+    },
+    {
+      "code": "sv",
+      "name": "Swedish",
+      "native": "Svenska",
+      "short": "SV",
+      "lexicon": true,
+      "prompt": "Svensk text:",
+      "letters": "åäöé"
+    },
+    {
+      "code": "da",
+      "name": "Danish",
+      "native": "Dansk",
+      "short": "DA",
+      "lexicon": true,
+      "prompt": "Dansk tekst:",
+      "letters": "æøåé"
+    },
+    {
+      "code": "no",
+      "name": "Norwegian",
+      "native": "Norsk",
+      "short": "NO",
+      "lexicon": true,
+      "prompt": "Norsk tekst:",
+      "letters": "æøåéóò"
+    },
+    {
+      "code": "fi",
+      "name": "Finnish",
+      "native": "Suomi",
+      "short": "FI",
+      "lexicon": true,
+      "prompt": "Suomenkielinen teksti:",
+      "letters": "äöåšž"
+    },
+    {
+      "code": "cs",
+      "name": "Czech",
+      "native": "Čeština",
+      "short": "CS",
+      "lexicon": true,
+      "prompt": "Český text:",
+      "letters": "áčďéěíňóřšťúůýž"
+    },
+    {
+      "code": "sk",
+      "name": "Slovak",
+      "native": "Slovenčina",
+      "short": "SK",
+      "lexicon": true,
+      "prompt": "Slovenský text:",
+      "letters": "áäčďéíĺľňóôŕšťúýž"
+    },
+    {
+      "code": "hu",
+      "name": "Hungarian",
+      "native": "Magyar",
+      "short": "HU",
+      "lexicon": true,
+      "prompt": "Magyar szöveg:",
+      "letters": "áéíóöőúüű"
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "native": "Türkçe",
+      "short": "TR",
+      "lexicon": true,
+      "prompt": "Türkçe metin:",
+      "letters": "çğıöşü"
+    },
+    {
+      "code": "hr",
+      "name": "Croatian",
+      "native": "Hrvatski",
+      "short": "HR",
+      "lexicon": true,
+      "prompt": "Tekst na hrvatskom:",
+      "letters": "čćđšž"
+    },
+    {
+      "code": "sl",
+      "name": "Slovenian",
+      "native": "Slovenščina",
+      "short": "SL",
+      "lexicon": true,
+      "prompt": "Besedilo v slovenščini:",
+      "letters": "čšžćđ"
+    },
+    {
+      "code": "et",
+      "name": "Estonian",
+      "native": "Eesti",
+      "short": "ET",
+      "lexicon": true,
+      "prompt": "Eestikeelne tekst:",
+      "letters": "äõöüšž"
+    },
+    {
+      "code": "lt",
+      "name": "Lithuanian",
+      "native": "Lietuvių",
+      "short": "LT",
+      "lexicon": true,
+      "prompt": "Tekstas lietuvių kalba:",
+      "letters": "ąčęėįšųūž"
+    },
+    {
+      "code": "ca",
+      "name": "Catalan",
+      "native": "Català",
+      "short": "CA",
+      "lexicon": true,
+      "prompt": "Text en català:",
+      "letters": "àçéèíïóòúü·"
+    },
+    {
+      "code": "zh",
+      "name": "Chinese",
+      "native": "中文",
+      "short": "中",
+      "lexicon": false,
+      "prompt": "中文文本：",
+      "letters": ""
+    }
+  ]
+}

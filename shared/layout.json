@@ -1,0 +1,73 @@
+{
+  "name": "qwerty-eu",
+  "notes": [
+    "Every row sums to 10 width units. A unit is (keyboard width / 10).",
+    "Row height is a client choice; the eval simulator assumes rowHeight = 1.35 units.",
+    "Key kinds: {\"k\": char} inserts a char (and is a spatial-model target);",
+    "  {\"gap\": w} is empty space; {\"action\": ...} is a function key.",
+    "Actions: shift, backspace, space, enter, layer (with \"to\"), emoji (opens the emoji panel).",
+    "Only char keys of the CURRENT layer participate in the spatial tap model.",
+    "longpress maps a base char to its popup alternatives (lowercase; the client",
+    "  upper-cases them when shift/caps is active; 'ß' upper-cases to 'ẞ').",
+    "The first entry in a longpress list is the default highlighted alternative.",
+    "A longpress entry is a string (inserted like a typed char) or an action object",
+    "  {\"action\": \"dictate\", \"label\": \"🎤\"}: shown as its label, picking it runs the action",
+    "  (dictate: start dictation) and inserts nothing."
+  ],
+  "layers": {
+    "letters": [
+      [{"k": "q"}, {"k": "w"}, {"k": "e"}, {"k": "r"}, {"k": "t"}, {"k": "y"}, {"k": "u"}, {"k": "i"}, {"k": "o"}, {"k": "p"}],
+      [{"gap": 0.5}, {"k": "a"}, {"k": "s"}, {"k": "d"}, {"k": "f"}, {"k": "g"}, {"k": "h"}, {"k": "j"}, {"k": "k"}, {"k": "l"}, {"gap": 0.5}],
+      [{"action": "shift", "w": 1.5}, {"k": "z"}, {"k": "x"}, {"k": "c"}, {"k": "v"}, {"k": "b"}, {"k": "n"}, {"k": "m"}, {"action": "backspace", "w": 1.5}],
+      [{"action": "layer", "to": "symbols", "label": "?123", "w": 1.5}, {"k": ","}, {"action": "emoji", "label": "😊"}, {"action": "space", "w": 4}, {"k": "."}, {"action": "enter", "w": 1.5}]
+    ],
+    "symbols": [
+      [{"k": "1"}, {"k": "2"}, {"k": "3"}, {"k": "4"}, {"k": "5"}, {"k": "6"}, {"k": "7"}, {"k": "8"}, {"k": "9"}, {"k": "0"}],
+      [{"k": "@"}, {"k": "#"}, {"k": "$"}, {"k": "_"}, {"k": "&"}, {"k": "-"}, {"k": "+"}, {"k": "("}, {"k": ")"}, {"k": "/"}],
+      [{"action": "layer", "to": "symbols2", "label": "=\\<", "w": 1.5}, {"k": "*"}, {"k": "\""}, {"k": "'"}, {"k": ":"}, {"k": ";"}, {"k": "!"}, {"k": "?"}, {"action": "backspace", "w": 1.5}],
+      [{"action": "layer", "to": "letters", "label": "ABC", "w": 1.5}, {"k": ","}, {"action": "emoji", "label": "😊"}, {"action": "space", "w": 4}, {"k": "."}, {"action": "enter", "w": 1.5}]
+    ],
+    "symbols2": [
+      [{"k": "~"}, {"k": "`"}, {"k": "|"}, {"k": "•"}, {"k": "√"}, {"k": "π"}, {"k": "÷"}, {"k": "×"}, {"k": "¶"}, {"k": "∆"}],
+      [{"k": "£"}, {"k": "€"}, {"k": "¥"}, {"k": "^"}, {"k": "°"}, {"k": "="}, {"k": "{"}, {"k": "}"}, {"k": "\\"}, {"k": "%"}],
+      [{"action": "layer", "to": "symbols", "label": "?123", "w": 1.5}, {"k": "["}, {"k": "]"}, {"k": "<"}, {"k": ">"}, {"k": "©"}, {"k": "®"}, {"k": "™"}, {"action": "backspace", "w": 1.5}],
+      [{"action": "layer", "to": "letters", "label": "ABC", "w": 1.5}, {"k": ","}, {"action": "emoji", "label": "😊"}, {"action": "space", "w": 4}, {"k": "."}, {"action": "enter", "w": 1.5}]
+    ]
+  },
+  "longpress": {
+    "a": ["á", "à", "â", "ä", "ã", "å", "ā", "ą", "ă", "æ"],
+    "c": ["ç", "ć", "č"],
+    "d": ["ď", "đ", "ð"],
+    "e": ["é", "è", "ê", "ë", "ē", "ė", "ę", "ě"],
+    "g": ["ğ"],
+    "i": ["í", "ì", "î", "ï", "ī", "į", "ı"],
+    "l": ["ł", "ľ", "ĺ", "·"],
+    "n": ["ñ", "ń", "ň"],
+    "o": ["ó", "ò", "ô", "ö", "õ", "ø", "ō", "ő", "œ"],
+    "r": ["ř", "ŕ"],
+    "s": ["ß", "ś", "š", "ș", "ş"],
+    "t": ["ț", "ť", "ţ", "þ"],
+    "u": ["ú", "ù", "û", "ü", "ū", "ů", "ű", "ų"],
+    "y": ["ý", "ÿ"],
+    "z": ["ž", "ź", "ż"],
+    ".": ["…", "?", "!", "'", "\"", ";", ":", "-", "(", ")"],
+    ",": [{"action": "dictate", "label": "🎤"}],
+    "-": ["–", "—", "_"],
+    "?": ["¿"],
+    "!": ["¡"],
+    "$": ["€", "£", "¥", "¢"],
+    "\"": ["„", "“", "”", "«", "»"],
+    "'": ["’", "‘", "‚", "‹", "›"],
+    "0": ["°", "∅"],
+    "1": ["¹", "½", "⅓", "¼"],
+    "2": ["²", "⅔"],
+    "3": ["³", "¾"],
+    "%": ["‰"],
+    "&": ["§"]
+  },
+  "physicalNeighbors": {
+    "q": "wa", "w": "qeas", "e": "wrsd", "r": "etdf", "t": "ryfg", "y": "tugh", "u": "yihj", "i": "uojk", "o": "ipkl", "p": "ol",
+    "a": "qwsz", "s": "awedxz", "d": "serfcx", "f": "drtgvc", "g": "ftyhbv", "h": "gyujnb", "j": "huikmn", "k": "jiolm", "l": "kop",
+    "z": "asx", "x": "zsdc", "c": "xdfv", "v": "cfgb", "b": "vghn", "n": "bhjm", "m": "njk"
+  }
+}

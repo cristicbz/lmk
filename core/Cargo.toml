@@ -1,0 +1,85 @@
+[workspace]
+resolver = "3"
+members = ["crates/lmk-num", "crates/lmk-kernels", "crates/lmk-core", "crates/lmk-model", "crates/lmk-search", "crates/lmk-ime", "tools/uniffi-bindgen"]
+default-members = ["crates/lmk-num", "crates/lmk-kernels", "crates/lmk-core", "crates/lmk-model", "crates/lmk-search", "crates/lmk-ime", "tools/uniffi-bindgen"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100.1"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[workspace.dependencies]
+lmk-num = { path = "crates/lmk-num" }
+lmk-kernels = { path = "crates/lmk-kernels" }
+half = { version = "2.7", default-features = false }
+rayon = "1.12"
+proptest = { version = "1.12", default-features = false, features = ["std"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+flate2 = { version = "1.1", default-features = false, features = ["rust_backend"] }
+unicode-normalization = { version = "0.1.26", default-features = false, features = ["std"] }
+unicode-properties = { version = "0.1.5", default-features = false, features = ["general-category"] }
+unicode-script = "0.5.9"
+unicode-segmentation = "1.13"
+uniffi = { version = "0.33", default-features = false, features = ["macro-scaffolding"] }
+log = "0.4"
+libc = "0.2"
+android_logger = "0.15"
+
+[workspace.lints.cargo]
+unused_dependencies = "deny"
+unused_workspace_dependencies = "deny"
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+missing_debug_implementations = "warn"
+unreachable_pub = "deny"
+unnameable_types = "deny"
+missing_docs = "deny"
+private_interfaces = "deny"
+private_bounds = "deny"
+
+[workspace.lints.rustdoc]
+broken_intra_doc_links = "deny"
+private_intra_doc_links = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+# Matrix kernels, attention loops, and search scorers take explicit tensor/accumulator parameters.
+too_many_arguments = "allow"
+# Mathematical and quantized GEMM/DP indices conventionally use short letters (i, j, k, m, n, x, y).
+many_single_char_names = "allow"
+# Quantized tensor layers use explicit paired math identifiers (e.g. w_q / w_k, q_scale / k_scale).
+similar_names = "allow"
+# Kernel dispatch and stateful IME input/glide state machines are clearest inline without artificial splitting.
+too_many_lines = "allow"
+# FFI config and search knob records directly mirror wire/UI boolean toggles.
+struct_excessive_bools = "allow"
+# Module-prefixed domain names (e.g. emoji::EmojiData, qwen3::Qwen3Model) remain readable across crates.
+module_name_repetitions = "allow"
+# Internal math/domain helpers reserve #[must_use] for critical edit, outcome, and job submission returns.
+must_use_candidate = "allow"
+# Internal error/panic/tech-term docs avoid per-method Error/Panics boilerplate and backtick churn.
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+doc_markdown = "allow"
+# SIMD and quantized microkernel inner-loop helpers force inlining intentionally.
+inline_always = "allow"
+# Cross-backend kernel parity assertions compare IEEE float bit patterns directly.
+float_cmp = "allow"
+# Assertions intentionally check len() == 0 alongside len() >= N bounds checks.
+assert_is_empty = "allow"
+
+# Tests do a lot of exhaustive/property checking: optimise them.
+[profile.test]
+opt-level = 3
+debug-assertions = true
+overflow-checks = true
+
+[profile.release]
+codegen-units = 1
+lto = "fat"
+debug = "line-tables-only"

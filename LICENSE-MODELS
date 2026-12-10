@@ -1,0 +1,30 @@
+# Model package license
+
+Copyright (c) 2026 Cristi Cobzarenco
+
+The quantized model packages distributed for `lmk` — the `tiny-<lang>-10m` student
+models and the `qwen3-asr-0.6b` package, including their `model.lmq4`, `audio.lmq4`,
+`tokenizer.bin`, `vocab_map.json`, `manifest.json` and `keep/*.bin` files, in the
+`models-v1` GitHub release and anywhere else they are redistributed — are licensed under
+the **Creative Commons Attribution-ShareAlike 4.0 International License
+(CC BY-SA 4.0)**.
+
+License text: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+Human-readable summary: https://creativecommons.org/licenses/by-sa/4.0/
+
+You are free to share and adapt the model packages, including commercially, provided
+that you give appropriate credit (see `CREDITS.md` and `NOTICE`), indicate changes, and
+distribute your contributions under the same license.
+
+The model packages are derived from **Qwen/Qwen3-ASR-0.6B-hf** (Apache License 2.0),
+and the lexicons and training corpora credited in `CREDITS.md` (CC BY-SA 4.0,
+CC BY 4.0, CC BY 2.0 FR). See `NOTICE` for the upstream notices.
+
+The `models-v1` release archives also include two small verification artefacts under
+their respective upstream licenses: `models/test-audio/en_sample.wav` from Google FLEURS
+(CC BY 4.0) in `tiny-models.tar.zst`, and tokenized Tatoeba test documents in
+`bpb_docs.json` (CC BY 2.0 FR) in `qwen3-asr-0.6b.tar.zst`.
+
+The application and library source code in this repository is licensed separately
+under Apache License 2.0 or the MIT license, at your option (see `LICENSE-APACHE`,
+`LICENSE-MIT` and the "License" section of `README.md`).

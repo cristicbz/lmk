@@ -1,0 +1,146 @@
+{
+  "emoji_version": "16.0",
+  "cldr_tag": "release-46-1",
+  "cldr_commit": "a9b86e3c64a4e8104a47cfcf80095f030c73ebfe",
+  "base_emoji": 1906,
+  "languages": {
+    "en": {
+      "cldr_locale": "en",
+      "entries": 1906,
+      "with_name": 1906,
+      "sha256": "9f55378556bd5511eaa8ca4c8871a45c42e6d9484fe95a48c34ce5f064342555"
+    },
+    "fr": {
+      "cldr_locale": "fr",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "e79196f469def27a11d7e2b51b582e2b2970a5ac3cf593c2b7cf28ad2c65c45c"
+    },
+    "de": {
+      "cldr_locale": "de",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "bb942dd4e4622797dc2bb34f07c4cd192883057066738660a1e11334eabdd071"
+    },
+    "es": {
+      "cldr_locale": "es",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "7bd791bb6c7558faad65dc15422e89268f7372632dfa532f37449a0ebc3d1d21"
+    },
+    "it": {
+      "cldr_locale": "it",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "d1e7d67463acc3e1a84423809506cff94a154afe780a2635f8f9a182efb92a80"
+    },
+    "pt": {
+      "cldr_locale": "pt",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "d3204b1a2b196599cbc19a55c94c35bf557d75b2dcd66d5af34a57b4146633bf"
+    },
+    "ro": {
+      "cldr_locale": "ro",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "89e11074bbabc962d62dc8ae238721e6f27a46cfbfaaa4825c3604fe5ae2129b"
+    },
+    "pl": {
+      "cldr_locale": "pl",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "9978d0db13ff76415adf983e922a3fce1c2d834bfc3ab4f88c273a53f46f9d1b"
+    },
+    "nl": {
+      "cldr_locale": "nl",
+      "entries": 1906,
+      "with_name": 1906,
+      "sha256": "86384a8cbad49e3ecec843dfcc2f915542c9cc0eee7c0f0222caa34f364f6e5e"
+    },
+    "sv": {
+      "cldr_locale": "sv",
+      "entries": 1892,
+      "with_name": 1892,
+      "sha256": "02033b2e4185ecbe773031d07480a787080a2bf648616a8c5da3d79e9d413a8a"
+    },
+    "da": {
+      "cldr_locale": "da",
+      "entries": 1631,
+      "with_name": 1631,
+      "sha256": "087bc8efb01565a035a4098544674d7fa6f955197d52a518e36de83e63c0b347"
+    },
+    "no": {
+      "cldr_locale": "no",
+      "entries": 1906,
+      "with_name": 1906,
+      "sha256": "d919c12d4a0771b96f52ca40aaff0b73a315e6a4c9d652996a00b5bce84b275b"
+    },
+    "fi": {
+      "cldr_locale": "fi",
+      "entries": 1906,
+      "with_name": 1906,
+      "sha256": "1a15ada422583d3e24c45048b6b4e961f1d401ca011952cc94db7246009eb436"
+    },
+    "cs": {
+      "cldr_locale": "cs",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "2f731a9442288f357c20abd885d208958e29244c825e65f3bb38bfc54c4d980f"
+    },
+    "sk": {
+      "cldr_locale": "sk",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "bdbf1da5b5819fa4eb048c66a570331d4959194a38cf28c3228ec013e73b3791"
+    },
+    "hu": {
+      "cldr_locale": "hu",
+      "entries": 1906,
+      "with_name": 1906,
+      "sha256": "c132c5d8d4d9ffabbf36b0edb84d3c577de2a712b0b5d9f002ba9968a8ab4834"
+    },
+    "tr": {
+      "cldr_locale": "tr",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "0cf6078049920fc417359cd8ff5f09a0f6f9214614427b6c36ade6c20fc61718"
+    },
+    "hr": {
+      "cldr_locale": "hr",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "0db4e1a80930d326056443f717c1ac8731bd26743983ee4d74aa2f1439686aa3"
+    },
+    "sl": {
+      "cldr_locale": "sl",
+      "entries": 1892,
+      "with_name": 1892,
+      "sha256": "b41f79a5ade49b4d0566bdba06d588281a9b8dc10f7537c3cb6ffd1ea7ae798d"
+    },
+    "et": {
+      "cldr_locale": "et",
+      "entries": 1906,
+      "with_name": 1906,
+      "sha256": "c96b34df7fc212305b62b59b2156ba8ba56fc8b9708c8a975f259546bd55cade"
+    },
+    "lt": {
+      "cldr_locale": "lt",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "e407b42ce5618f58407f9ccd6978c5c9ee84482beab20682f147125ff2623de6"
+    },
+    "ca": {
+      "cldr_locale": "ca",
+      "entries": 1906,
+      "with_name": 1906,
+      "sha256": "5373be98aecc9e11eab28a273c76a5f4c79996eb332e7ae5a2f72cc744ef3ce1"
+    },
+    "zh": {
+      "cldr_locale": "zh",
+      "entries": 1905,
+      "with_name": 1905,
+      "sha256": "7fade39eb444c13220b633ee1a9c5430f89c04cb25f60ae775365cbdebb8ce7d"
+    }
+  }
+}

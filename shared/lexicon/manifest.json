@@ -1,0 +1,229 @@
+{
+  "en": {
+    "source_file": "content/2018/en/en_full.txt",
+    "min_count": 20,
+    "entries": 159487,
+    "total_count": 991446164,
+    "sha256": "479af20902413fda0ac3d35313c85822359d4ce305d42d102788a13a1e2c9f49",
+    "blend": {
+      "leipzig": [
+        "eng_news_2025_1M",
+        "eng_wikipedia_2016_1M"
+      ],
+      "wiktionary": "4d03b6cba283744756c57ff661c2c6cbfe34fcf8ff513a966576cf7d97e91a99",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "fr": {
+    "source_file": "content/2018/fr/fr_full.txt",
+    "min_count": 20,
+    "entries": 184144,
+    "total_count": 990965410,
+    "sha256": "0d806335043eac08355c989b191e328e8aaaba9131dc298777b526d88b34d3a6",
+    "blend": {
+      "leipzig": [
+        "fra_news_2024_1M",
+        "fra_wikipedia_2021_1M"
+      ],
+      "wiktionary": "224fce45865bad43c4f43f11d0f6fc84e044ffda8407c549609639cfc7d38cc7",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "de": {
+    "source_file": "content/2018/de/de_full.txt",
+    "min_count": 20,
+    "entries": 300000,
+    "total_count": 982877899,
+    "sha256": "834a9c8089dd87475b2d386e6d4a63042546cf5340ee481eea0a06133947b55c",
+    "blend": {
+      "leipzig": [
+        "deu_news_2025_1M",
+        "deu_wikipedia_2021_1M"
+      ],
+      "wiktionary": "e16ea346863a1d0bc9e0533f83015b3847ec8b0a065ad2620b76a19bb005b520",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "es": {
+    "source_file": "content/2018/es/es_full.txt",
+    "min_count": 20,
+    "entries": 213545,
+    "total_count": 990038409,
+    "sha256": "c337c959979c7d539e3f93d79baa6497dfc213be3569a1e8bbb0175de3e18d16",
+    "blend": {
+      "leipzig": [
+        "spa_news_2024_1M",
+        "spa_wikipedia_2021_1M"
+      ],
+      "wiktionary": "b25cd18584e510c516e4c9afac42a87e5acfd6bc1a13ea96a94057899521a427",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "it": {
+    "source_file": "content/2018/it/it_full.txt",
+    "min_count": 20,
+    "entries": 201781,
+    "total_count": 988768021,
+    "sha256": "713962fc4368ab8aaced7da87d75f0f54c218cbf3c38762a4776c8b266f5307a",
+    "blend": {
+      "leipzig": [
+        "ita_news_2024_1M",
+        "ita_wikipedia_2021_1M"
+      ],
+      "wiktionary": "edfb787898b80c6ed20db5601741c8d42ad6f59c1c618e396ab34c702a448b63",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "pt": {
+    "source_file": "content/2018/pt/pt_full.txt",
+    "min_count": 20,
+    "entries": 212708,
+    "total_count": 990360015,
+    "sha256": "f725c4f1e0af585f30c2765a82810203becf63f166e0654b899f0d3a10d8dfc2",
+    "blend": {
+      "leipzig": [
+        "por-pt_web_2015_1M",
+        "por_wikipedia_2021_1M"
+      ],
+      "wiktionary": "0db87ddd508032c4e986fe818826801c9b167b2ee4f8315763166f0fa4014480",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "ro": {
+    "source_file": "content/2018/ro/ro_full.txt",
+    "min_count": 20,
+    "entries": 232197,
+    "total_count": 988491741,
+    "sha256": "ed8804404143f8cdecacff53eb42bf8562e4bed7c8c74e5ded8a170274faf56a",
+    "blend": {
+      "leipzig": [
+        "ron_news_2024_1M",
+        "ron_news_2022_1M",
+        "ron_wikipedia_2021_1M"
+      ],
+      "wiktionary": "820a084160beef8856a268ebdc9488ba2a7f2c1aa62d18fb9484a006f0c0b652",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "pl": {
+    "source_file": "content/2018/pl/pl_full.txt",
+    "min_count": 20,
+    "entries": 300000,
+    "total_count": 978775892,
+    "sha256": "5f42bb4dc51ffb3d15d19847de2957a19b4439f3eec497dc62074aa8ab174d14",
+    "blend": {
+      "leipzig": [
+        "pol_news_2024_1M",
+        "pol_wikipedia_2021_1M"
+      ],
+      "wiktionary": "c620e7fc1fe4287720cbb72939e5fa0e4cd95797c1719a5c480b16de5d959bd0",
+      "subtitle_weight": 0.85,
+      "count_scale": 1000
+    }
+  },
+  "nl": {
+    "source_file": "content/2018/nl/nl_full.txt",
+    "min_count": 6,
+    "entries": 221436,
+    "total_count": 261394236,
+    "sha256": "15a32c84fae7e1ad19cafd6214a799870133fb6827c88bb6e68acd9b454ea748"
+  },
+  "sv": {
+    "source_file": "content/2018/sv/sv_full.txt",
+    "min_count": 3,
+    "entries": 276259,
+    "total_count": 110785504,
+    "sha256": "c02711960e1957a562889c221a90eaa01e383ac479982751d22db955d28df77e"
+  },
+  "da": {
+    "source_file": "content/2018/da/da_full.txt",
+    "min_count": 3,
+    "entries": 215883,
+    "total_count": 87965216,
+    "sha256": "d7dcada936d175525a8d013b74d5928b52945a615f5fa3aab19cba8d3d18f0cd"
+  },
+  "no": {
+    "source_file": "content/2018/no/no_full.txt",
+    "min_count": 3,
+    "entries": 170586,
+    "total_count": 52211133,
+    "sha256": "818b69cba364fa2a8b0e9662831f76b18e4467fca1d0891d89354b985ac99633"
+  },
+  "fi": {
+    "source_file": "content/2018/fi/fi_full.txt",
+    "min_count": 3,
+    "entries": 300000,
+    "total_count": 127455767,
+    "sha256": "42ab38899d6aa3ffbcba1464dd2a1770de93dad17c74f6af0eb95bbb10c0a11e"
+  },
+  "cs": {
+    "source_file": "content/2018/cs/cs_full.txt",
+    "min_count": 5,
+    "entries": 300000,
+    "total_count": 239617189,
+    "sha256": "17c42450f0b0f144841427f214bebf6463147f3e4b43407baff37b4c15724cc1"
+  },
+  "sk": {
+    "source_file": "content/2018/sk/sk_full.txt",
+    "min_count": 3,
+    "entries": 286103,
+    "total_count": 50225889,
+    "sha256": "f8b22a5cfafc523904f97791580064f22020ada32ce01995d5f38fcf90fa8d77"
+  },
+  "hu": {
+    "source_file": "content/2018/hu/hu_full.txt",
+    "min_count": 5,
+    "entries": 300000,
+    "total_count": 218316188,
+    "sha256": "f154a804ed09b6eed8bb98b2b49b873dfcf07a37648d1887ca3d0b880b4580a8"
+  },
+  "tr": {
+    "source_file": "content/2018/tr/tr_full.txt",
+    "min_count": 5,
+    "entries": 300000,
+    "total_count": 219398245,
+    "sha256": "4ea3739f47bb142ae45ab2ceb5daafbd9c0be9bfa7b89e3402e8cffdb55cc3e3"
+  },
+  "hr": {
+    "source_file": "content/2018/hr/hr_full.txt",
+    "min_count": 5,
+    "entries": 300000,
+    "total_count": 211118979,
+    "sha256": "2f21b2d35eadd515a9be0371543e38eebf1d3d664bfcf29ecd60af2d24f03847"
+  },
+  "sl": {
+    "source_file": "content/2018/sl/sl_full.txt",
+    "min_count": 3,
+    "entries": 300000,
+    "total_count": 104746754,
+    "sha256": "9bce59f3277efde4eb1c7aa72dcfba7269c4506162c1041dda284624f7184ed3"
+  },
+  "et": {
+    "source_file": "content/2018/et/et_full.txt",
+    "min_count": 3,
+    "entries": 300000,
+    "total_count": 64779542,
+    "sha256": "d9cb005cd1b23d0ce25a08fe4adf3deff1cbb3bb29581b4888b479efb356cbae"
+  },
+  "lt": {
+    "source_file": "content/2018/lt/lt_full.txt",
+    "min_count": 3,
+    "entries": 116794,
+    "total_count": 6867526,
+    "sha256": "d8bd4a862328efcc7c5109c813f0624365613c586372969b7b6a0e728ab07a61"
+  },
+  "ca": {
+    "source_file": "content/2018/ca/ca_full.txt",
+    "min_count": 3,
+    "entries": 31194,
+    "total_count": 3217998,
+    "sha256": "cd70ac4f9f8ed4ceb30b8abf8f0d53cc2a83945d41f9c979f49cfa129960bb19"
+  }
+}

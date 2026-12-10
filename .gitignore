@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+eval/results/
+*.log
+.pi/
+
+# converted model files for on-device inference (large; built by tools)
+models/
+
+# generated/local workspace (logs, results, fetched corpora, exported models)
+build/

@@ -1,0 +1,67 @@
+# NOTICE
+
+lmk
+Copyright 2026 Cristi Cobzarenco
+
+This repository contains and distributes material developed by third parties. The
+following notices apply in addition to the licenses declared in `LICENSE-APACHE`,
+`LICENSE-MIT` and `LICENSE-MODELS`.
+
+## Qwen3-ASR-0.6B
+
+The `qwen3-asr-0.6b` model package and the `tiny-<lang>-10m` student models are
+derived from **Qwen/Qwen3-ASR-0.6B-hf** (Qwen team, Alibaba Cloud), distributed under
+the Apache License, Version 2.0 (https://huggingface.co/Qwen/Qwen3-ASR-0.6B-hf).
+The Apache License 2.0 text is reproduced in `LICENSE-APACHE`.
+
+## Unicode data
+
+* `shared/emoji/catalog.json` is derived from Unicode Emoji 16.0 `emoji-test.txt`
+  (© 2024 Unicode, Inc.), distributed under the Unicode License v3
+  (SPDX: `Unicode-3.0`, https://www.unicode.org/license.txt).
+* `shared/emoji/keywords/*.json` are derived from Unicode CLDR 46.1 annotations
+  (© 1991-2024 Unicode, Inc.), distributed under the Unicode License v3. The license
+  text is reproduced in `shared/emoji/keywords/LICENSE` (and bundled into the Android
+  app as `LICENSE-UNICODE`).
+
+## Word-frequency lexicons
+
+`shared/lexicon/*.tsv.gz` are licensed **CC BY-SA 4.0** and adapted from:
+
+* **FrequencyWords** by Hermit Dave (https://github.com/hermitdave/FrequencyWords),
+  whose `content/2018/**` lists are counts over **OpenSubtitles 2018** (OPUS,
+  https://opus.nlpl.eu/OpenSubtitles2018.php; Lison, Tiedemann & Kouylekov,
+  "OpenSubtitles2018: Statistical Rescoring of Sentence Alignments in Large, Noisy
+  Parallel Corpora", LREC 2018; subtitles from https://www.opensubtitles.org/).
+  Upstream content is CC BY-SA 4.0; upstream code is MIT.
+* **Leipzig Corpora Collection** word lists (Universität Leipzig / Sächsische Akademie
+  der Wissenschaften zu Leipzig / InfAI, https://wortschatz.uni-leipzig.de/en/download/;
+  Goldhahn, Eckart & Quasthoff, LREC 2012), CC BY 4.0. Only word counts are used.
+* **English Wiktionary** via wiktextract / kaikki.org (https://en.wiktionary.org/,
+  https://kaikki.org/dictionary/; T. Ylonen, "Wiktextract: Wiktionary as Machine-Readable
+  Structured Data", LREC 2022), CC BY-SA 4.0 and GFDL. Word validity only.
+
+Full source pins, transforms and per-language attribution are in
+`shared/lexicon/CREDITS.md` (bundled into the Android app as `LEXICON-CREDITS.md`).
+
+## Training, calibration and verification corpora
+
+The distillation and calibration tooling under `tools/train-tiny` and `tools/lmkconv`
+reads additional corpora whose bulk datasets are not redistributed here. The `models-v1`
+release archives include two small verification artefacts derived from them under their
+respective upstream licenses:
+
+* **Tatoeba** sentence pairs (https://tatoeba.org), CC BY 2.0 FR — `qwen3-asr-0.6b.tar.zst`
+  includes tokenized Tatoeba test documents in `bpb_docs.json` for quantization parity checks.
+* **Leipzig Corpora Collection** sentence corpora, CC BY 4.0.
+* **OpenSubtitles 2018** sentences (OPUS), CC BY-SA 4.0.
+* **FLEURS** audio references (Google, CC BY 4.0) for ASR parity checks —
+  `tiny-models.tar.zst` includes one English test clip (`models/test-audio/en_sample.wav`)
+  for dictation integration tests.
+
+See `CREDITS.md` for citations.
+
+## Gradle wrapper
+
+`android/gradlew` and `android/gradlew.bat` are the standard Gradle wrapper scripts,
+Copyright the Gradle authors, Apache License 2.0.

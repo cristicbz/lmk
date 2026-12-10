@@ -1,0 +1,91 @@
+# Mixed English and Romanian everyday messages (code-switching & bilingual texting), one per line.
+Hey, ajung în zece minute, can you hold a table outside?
+Am terminat standup-ul acum, let's grab a quick flat white downstairs.
+Scuze pentru răspunsul întârziat, I was stuck inside a client call.
+Can you check dacă mai avem cafea boabe sau luăm de la colț?
+Tocmai am primit un email ciudat from HR about our quarterly review.
+Let's leave early mâine dimineață ca să evităm traficul de pe centură.
+Am găsit un restaurant thai super bun right next to the station.
+Did you remember să încui ușa din spate before heading out today?
+Mi-a picat Wi-Fi-ul exact when I started sharing my architecture slides.
+Could you send me factura pentru hotel ca să o urc în contabilitate?
+Azi lucrez de acasă because the plumber is coming around eleven thirty.
+Hai să facem un quick sync after lunch about the release checklist.
+I'm running low on battery, te sun imediat ce ajung lângă priză.
+Știi cumva dacă magazinul din mall still stocks those running socks?
+Am făcut deploy pe staging, could you smoke-test the login flow please?
+We should book biletele de avion acum până nu sar prețurile iar.
+Nu uita să aduci your portable charger și cablul de rezervă diseară.
+Thanks pentru prânz, that spicy ramen really hit the spot today.
+Mâine avem o ședință lungă with the design team about onboarding screens.
+Are we still meeting la piață sau mutăm planul pe duminică?
+Am cumpărat niște avocado și sourdough bread de la brutăria nouă.
+My train is delayed again, cred că ajung pe la opt fără zece.
+Poți să dai un ping lui Andrei about the missing Figma link?
+I accidentally muted myself în timp ce explicam bug-ul din cache layer.
+Hai să comandăm niște pizza sau sushi, feeling way too exhausted to cook.
+Abia acum realizez că we forgot to pack rain jackets for Brașov.
+Could you pick up lapte de ovăz și banane if you stop nearby?
+Am lăsat laptopul în backpack și mi-am uitat adaptorul HDMI acasă.
+Let's split the Uber fare mâine după concert ca să ajungem repede.
+Vremea arată superb weekendul ăsta, maybe we should hike near Sinaia.
+Mi s-a stricat cafetiera dimineață, so I survived on instant coffee today.
+Can you double-check dacă prezentarea mea are toate graficele actualizate corect?
+M-am oprit rapid la farmacie, grabbed throat lozenges and vitamin C.
+Nu mai găsesc căștile nicăieri, have you seen them on my desk?
+Should we invite și colegii din Cluj to Friday's board game night?
+Aștept curierul cu pachetul de la Amazon, sper să vină până la patru.
+I'll make a quick lentil soup diseară dacă iei tu niște pâine caldă.
+Șeful a mutat demo-ul de joi to Friday morning at ten sharp.
+Please remind me mâine să sun la bancă pentru cardul nou expirat.
+Am salvat toate pozele din vacanță inside our shared cloud folder tonight.
+Let's test this pull request împreună înainte să facem merge pe main.
+Mă doare îngrozitor capul acum, stared at glowing monitors way too long.
+Did the vet text back despre vaccinul lui Rex sau mai sunăm?
+Hai să ieșim la o plimbare scurtă through the park before sunset hits.
+Am găsit un loc liber de parcare right behind the library entrance.
+Can we reschedule discuția noastră pentru miercuri pe la ora trei?
+Mi-am luat bilet la trenul de seară, arriving around nine fifteen tonight.
+You won't believe ce coadă uriașă era azi la oficiul poștal central.
+Pun eu muzica pentru road trip dacă te ocupi tu de snacks.
+I'm heading towards the metro now, ne vedem direct la intrarea principală.
+Ai apucat să citești feedback-ul de la reviewer pentru ultimul nostru commit?
+We ran out of dishwasher tablets, poți adăuga pe lista de cumpărături?
+Am încercat rețeta ta de clătite și they turned out super fluffy.
+Don't forget că mâine dimineață vine curierul pentru returul de adidași.
+A început să plouă torențial afară, lucky me for packing my folding umbrella.
+Can you print două copii ale biletelor before we leave for Otopeni?
+M-am blocat într-un bug dubios where the async queue drops stale replies.
+Let's grab iced matcha după ce terminăm treaba la primărie azi.
+Am verificat prognoza pentru munte și it might snow above two thousand meters.
+Sorry pentru întârziere, tramvaiul a stat oprit zece minute lângă pod.
+Could you water plantele de pe balcon while we're visiting Cluj?
+Am terminat de împachetat bagajul, just need to grab my passport now.
+Ce zici dacă mergem la film diseară, maybe the eight o'clock screening?
+My smartwatch died halfway through alergarea mea din parcul Herăstrău astăzi.
+Te rog trimite-mi și mie linkul către documentul cu estimările de buget.
+I'm roasting sweet potatoes și broccoli cu puțin parmezan pentru cină acum.
+Vecinii renovează apartamentul de sus, so good luck focusing on calls today.
+Let's check whether farmacia de gardă mai are sirop de tuse disponibil.
+Am primit confirmarea pentru cazare, check-in starts at three in the afternoon.
+Can you grab niște apă minerală și lămâi on your way upstairs?
+Aplicația de parcare a crăpat de două ori before accepting my card.
+Ne auzim diseară după opt because I have back-to-back interviews right now.
+I left my reusable mug lângă chiuveta din bucătăria de la etajul trei.
+Ar fi genial să organizăm un brunch duminică at that cozy spot downtown.
+Did you manage să repari robinetul sau mai chemăm instalatorul mâine?
+Am cumpărat bilete la concertul din mai, seats are right near center stage.
+Please check if ușa de la balcon e închisă bine înainte să pleci.
+Mi-am schimbat parola la router și now the printer refuses to connect.
+Let's catch up la o bere artizanală after we ship this milestone.
+Am adus prăjitură cu mere de la mama, come grab a slice upstairs.
+My keyboard shortcut stopped working după ultimul update de sistem din dimineața asta.
+Poți să rezervi o masă pentru șase people at the Lebanese bistro?
+I'm trying to finish acest raport trimestrial before shutting down my laptop.
+Azi am prins un apus incredibil while walking back from the gym.
+Can we swap tura de sâmbătă pentru că am niște musafiri din Brașov?
+Am verificat presiunea în roți și everything looks solid for the highway drive.
+Let's bring extra wool socks deoarece cabana se răcește serios după apus.
+Nu știu de ce alarma n-a sunat, maybe Do Not Disturb stayed active.
+Could you forward mesajul de la proprietar cu citirea contorului de gaz?
+Am ajuns acasă cu bine, text me tomorrow once you settle into work.

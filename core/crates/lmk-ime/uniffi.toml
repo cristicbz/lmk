@@ -1,0 +1,4 @@
+[crates.lmk_ime.bindings.kotlin]
+package_name = "dev.lmk.ime.core"
+cdylib_name = "lmk_ime"
+generate_immutable_records = true

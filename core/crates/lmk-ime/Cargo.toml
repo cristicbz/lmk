@@ -1,0 +1,50 @@
+[package]
+name = "lmk-ime"
+description = "Event-driven Rust IME core for Android: touch model v2, text/editor state, suggestion strip, swipe/glide, emoji search, dictation DSP/ASR, Qwen3/lexicon engine worker, and typed UniFFI bindings"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+testing = []
+
+[[example]]
+name = "stdio_ime"
+required-features = ["testing"]
+
+[[example]]
+name = "ime_bench"
+required-features = ["testing"]
+
+[dependencies]
+lmk-num = { workspace = true }
+lmk-core = { path = "../lmk-core" }
+lmk-search = { path = "../lmk-search" }
+lmk-model = { path = "../lmk-model" }
+uniffi = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true, features = ["preserve_order", "float_roundtrip"] }
+flate2 = { workspace = true }
+unicode-normalization = { workspace = true }
+unicode-properties = { workspace = true }
+unicode-script = { workspace = true }
+unicode-segmentation = { workspace = true }
+rayon = { workspace = true }
+log = { workspace = true }
+
+[dev-dependencies]
+lmk-ime = { path = ".", features = ["testing"] }
+
+[target.'cfg(any(target_os = "linux", target_os = "android"))'.dependencies]
+libc = { workspace = true }
+
+[target.'cfg(target_os = "android")'.dependencies]
+android_logger = { workspace = true }
+
+[lints]
+workspace = true
